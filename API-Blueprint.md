@@ -61,7 +61,7 @@ if let transition = blueprint?.transition("Polls", action: "Create") {
 We can use [Alamofire](https://github.com/Alamofire/Alamofire) to perform this action as follows:
 
 ```swift
-let baseURL = NSURL(string: "https://pollsapi.herokuapp.com")
+let baseURL = NSURL(string: "https://pollsapi.herokuapp.com/")
 request(baseURL, transition, parameters: nil, attributes: nil).responseJSON {
   (_, _, json, _) in
 
